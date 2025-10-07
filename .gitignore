@@ -1,0 +1,49 @@
+# Laravel specific
+/vendor/
+node_modules/
+public/storage
+storage/*.key
+.env
+.env.*
+.env.backup
+Homestead.yaml
+Homestead.json
+/.vagrant
+
+# Laravel logs & cache
+/storage/*.key
+/storage/app/public
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/logs/*
+/bootstrap/cache/*.php
+
+# IDE & OS files
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+.DS_Store
+Thumbs.db
+*.log
+
+# Composer & npm artifacts
+composer.lock
+package-lock.json
+npm-debug.log
+yarn-error.log
+.pnpm-debug.log
+
+# PHPUnit
+.phpunit.result.cache
+coverage/
+.php_cs.cache
+
+# Other
+/public/hot
+/public/mix-manifest.json
+/public/js/*.map
+/public/css/*.map
+/public/build
+/public/vendor
